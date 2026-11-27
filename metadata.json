@@ -1,0 +1,6 @@
+{
+  "name": "NSTD MEDIA SOLUSTION — Virtual Office",
+  "description": "Kantor virtual 3D interaktif NSTD MEDIA SOLUSTION lengkap dengan gerbang utama, area resepsionis berlogo, ruang kerja, ruang rapat, studio media, dan ruang direktur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
